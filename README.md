@@ -48,6 +48,10 @@ committed.
 4. Under **Settings → Pages**, select **GitHub Actions** as the source.
 5. Push to `main`, or manually run **Deploy LayerPocket Pages**.
 
+Pages must be enabled once in repository settings before the workflow can
+deploy. A `Get Pages site failed` / `Not Found` error from `configure-pages`
+means this step has not been completed.
+
 For the GitHub account `ACCOUNT`, use:
 
 ```text
