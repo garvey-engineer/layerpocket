@@ -65,10 +65,11 @@ LayerPocket release build.
 
 ## Release ownership
 
-The policy reflects the LayerPocket implementation reviewed on 2026-07-15:
+The policy reflects the LayerPocket implementation reviewed on 2026-12-25:
 offline document processing, no developer-operated analytics or advertising,
-local drafts, privacy-safe in-memory diagnostic codes, and StoreKit purchases
-handled by Apple.
+local drafts, in-memory diagnostic codes, and StoreKit purchases handled by Apple.
+Version 1.0.3 adds user-initiated image and project exports through Files
+(including iCloud Drive) and the system share sheet.
 
 Review the pages whenever file limits, data flows, dependencies, support
 providers, hosting, or purchase behavior changes. Do not add trackers, remote

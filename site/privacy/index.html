@@ -40,7 +40,7 @@
         <p class="eyebrow">Legal</p>
         <h1>Privacy Policy</h1>
         <p>LayerPocket processes documents on your device and does not upload them to the developer.</p>
-        <p class="meta">Effective and last updated: July 15, 2026</p>
+        <p class="meta">This version takes effect December 25, 2026.</p>
       </div>
 
       <div class="content-layout">
@@ -48,7 +48,7 @@
           <strong>On this page</strong>
           <a href="#scope">Scope and developer</a>
           <a href="#app-data">App data</a>
-          <a href="#files">Files and Photos</a>
+          <a href="#files">Files, exports, and sharing</a>
           <a href="#purchases">Purchases</a>
           <a href="#diagnostics">Diagnostics</a>
           <a href="#support">Support messages</a>
@@ -77,10 +77,12 @@
           </section>
 
           <section id="files">
-            <h2>3. Files, Photos, and local storage</h2>
-            <p>LayerPocket accesses only files or photos you select for import through Apple’s system interfaces. The app works on an app-owned local copy and does not modify the original PSD. Temporary processing files are managed locally by the app and iOS.</p>
-            <p>Only after you request an export does LayerPocket save the generated image to your Photos library. The app does not save exports to Files or other destinations. iOS controls Photos access, which you can review or change in system settings.</p>
-            <p>Drafts and imported fonts remain in protected local app storage until you delete them or delete the app. Because they are excluded from backups, deleting the app, erasing your device, or moving to a new device may permanently remove them. Save any finished images you need to Photos before doing so.</p>
+            <h2>3. Files, exports, and sharing</h2>
+            <p><strong>Opening a file.</strong> You choose which files or photos to open. LayerPocket edits a local copy and leaves the original PSD intact. The app and iOS manage temporary files on your device.</p>
+            <p><strong>Exporting an image.</strong> You can save a PNG or JPG to Photos. You can change Photos access in Settings. Starting with version 1.0.3, you can also save an image to a location you choose in Files or send it using the system share sheet.</p>
+            <p><strong>Sharing an editable project.</strong> Starting with version 1.0.3, you can save or share a draft as a .lpkt file. It can contain the draft title, layer names, text, images, and hidden layers. If you only want someone to see the finished image, share a PNG or JPG instead.</p>
+            <p><strong>Using iCloud Drive.</strong> If you choose iCloud Drive in Files, Apple stores and syncs the exported file according to your iCloud settings. Opening a .lpkt file in LayerPocket creates a separate local draft. LayerPocket does not automatically upload drafts or sync later edits. To transfer changes, export another copy.</p>
+            <p>When you save or share a file, the app, service, or recipient you choose can access the copy. Storage and sharing services handle files under their own privacy policies. The transfer does not pass through a LayerPocket server.</p>
           </section>
 
           <section id="purchases">
@@ -108,12 +110,15 @@
 
           <section id="sharing">
             <h2>8. Sharing, sale, and tracking</h2>
-            <p>I do not sell personal information, use it for targeted advertising, or track you across apps or websites. Apple processes information for App Store purchases, GitHub processes information for website hosting, and email providers process support communications. I may disclose information when reasonably necessary to comply with law, respond to valid legal process, prevent fraud or abuse, or protect users, rights, and service security.</p>
+            <p>I do not sell personal information, use it for targeted advertising, or track you across apps or websites. Apple handles App Store purchases and stores files if you choose iCloud Drive. GitHub hosts this site, and email providers process support messages. I may disclose information when reasonably necessary to comply with law, respond to valid legal process, prevent fraud or abuse, or protect users, rights, and service security.</p>
           </section>
 
           <section id="retention">
             <h2>9. Retention, choices, and rights</h2>
-            <p>Deleting LayerPocket removes drafts, imported fonts, preferences, and other data in the app container. The Boolean Pro hint stored in Keychain may remain on the same device after uninstall because iOS controls Keychain lifecycle; it does not contain identity, transaction, or payment details and is cleared by LayerPocket when StoreKit reports that Pro access is no longer valid. Support communications are retained only for as long as reasonably necessary to resolve the request, maintain essential support records, prevent abuse, and meet legal obligations.</p>
+            <p>Deleting LayerPocket removes local drafts, imported fonts, preferences, and other data in the app container. Drafts and imported fonts are excluded from device backups. Before deleting the app or switching devices, use version 1.0.3 or later to export the projects you want to keep. Save your custom font files separately because they are not included in the project.</p>
+            <p>Deleting a draft or the app does not remove copies saved outside the app, such as in Photos or iCloud Drive. Delete those copies where you saved them. LayerPocket cannot recall files you have already sent to someone else.</p>
+            <p>The Boolean Pro hint stored in Keychain may remain on the same device after uninstall because iOS controls Keychain storage. It contains no identity, transaction, or payment details. LayerPocket clears it when StoreKit reports that Pro access is no longer valid.</p>
+            <p>Support communications are retained only for as long as reasonably necessary to resolve the request, maintain essential support records, prevent abuse, and meet legal obligations.</p>
             <p>You may ask me to provide, correct, or delete personal information associated with your support email. Depending on where you live, local law may provide additional rights or the right to complain to a data-protection authority. I may need to verify your request and may retain information when law or security requires it.</p>
           </section>
 
